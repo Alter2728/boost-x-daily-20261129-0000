@@ -1,3 +1,6 @@
+// Entry program for make.fun's boost-x-daily-20261129-0000 bounty.
+// The entry itself is the four X posts named in POSTS.json; this program
+// only hands that file to the grader by copying it into the output dir.
 import { copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
