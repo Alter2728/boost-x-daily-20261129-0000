@@ -1,6 +1,8 @@
 # Boost make.fun's newest posts on X
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-000000)](https://make.fun/bounty/boost-x-daily-20261129-0000)
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/Alter2728/boost-x-daily-20261129-0000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/Alter2728/boost-x-daily-20261129-0000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
 
 This entry boosts make.fun's newest posts on X with four quote posts. The links to those quote posts are listed in `POSTS.json` at the repository root.
 
